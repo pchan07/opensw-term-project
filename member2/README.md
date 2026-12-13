@@ -26,7 +26,7 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 # macOS / Linux
 source .venv/bin/activate
-
+```
 ## 알고리즘
 입력 이미지를 최대 변 길이 기준으로 리사이즈한 뒤, 외곽 사각형 후보를 찾아 원근 변환을 수행합니다. 이후 양방향 필터와 CLAHE 또는 적응형 이진화로 조명을 보정한 다음, Canny 엣지와 윤곽선 검출을 통해 일정 면적(`min_area`) 이상의 도형·영역을 추출하고 행/열 순서로 정렬합니다.
 
